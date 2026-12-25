@@ -1,0 +1,48 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #1e1e1e;
+  }
+}
+
+main {
+  position: relative;
+  height: 100vh;
+}
+
+canvas, #handwriting {
+  display: block;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+canvas {
+  box-shadow: 0 10px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+}
+
+#handwriting svg {
+  z-index: 10;
+}
+
+@keyframes draw {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("resc/Roboto/Roboto-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Source Serif";
+  src: url("resc/Source_Serif_4/SourceSerif4-Regular.ttf");
+}

@@ -1,0 +1,17 @@
+{
+  "scripts": {
+    "serve": "npm run clean && node build.js serve",
+    "build": "npm run clean && node build.js build",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "p5": "^2.4.0"
+  },
+  "devDependencies": {
+    "ai-tokenizer": "^1.0.7",
+    "esbuild": "^0.28.2",
+    "esbuild-plugin-copy": "^2.1.1",
+    "rimraf": "^6.1.6",
+    "typescript": "^7.1.2"
+  }
+}
